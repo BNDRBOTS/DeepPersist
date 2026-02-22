@@ -3,10 +3,6 @@
   "buildCommand": "next build",
   "installCommand": "npm install",
   "outputDirectory": ".next",
-  "env": {
-    "NEXT_PUBLIC_SUPABASE_URL": "https://qmtzyzcwnysngficocqm.supabase.co",
-    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_drNDjOvGompTqxOuP_MBag_1bazxeDB"
-  },
   "regions": ["iad1"],
   "functions": {
     "pages/api/chat.js": {
